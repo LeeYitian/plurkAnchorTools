@@ -53,7 +53,7 @@ export async function GET(request: NextRequest) {
         ? "iOS"
         : "PC";
     authorizeParams.set("deviceid", deviceId);
-    authorizeParams.set("model", model);
+    // authorizeParams.set("model", model);
   }
 
   const isLocal = request.url.includes("localhost");
